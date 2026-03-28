@@ -1,0 +1,16 @@
+﻿src/__tests__/properties/error-messages.property.test.ts(27,3): error TS2353: Object literal may only specify known properties, and 'ja' does not exist in type 'Record<"en", Record<string, unknown>>'.
+src/__tests__/properties/i18n.property.test.ts(102,34): error TS2367: This comparison appears to be unintentional because the types '"en"' and '"ja"' have no overlap.
+src/__tests__/properties/seo.property.test.ts(127,38): error TS2339: Property 'card' does not exist on type 'Twitter'.
+  Property 'card' does not exist on type 'TwitterMetadata'.
+src/app/[locale]/tools/[tool]/page.tsx(154,5): error TS2322: Type 'Locale' is not assignable to type '"en"'.
+  Type '"ja"' is not assignable to type '"en"'.
+src/app/[locale]/tools/[tool]/page.tsx(187,79): error TS2345: Argument of type 'Locale' is not assignable to parameter of type '"en"'.
+  Type '"ja"' is not assignable to type '"en"'.
+src/app/[locale]/tools/[tool]/page.tsx(191,66): error TS2345: Argument of type 'Locale' is not assignable to parameter of type '"en"'.
+  Type '"ja"' is not assignable to type '"en"'.
+src/app/[locale]/tools/[tool]/page.tsx(192,70): error TS2345: Argument of type 'Locale' is not assignable to parameter of type '"en"'.
+  Type '"ja"' is not assignable to type '"en"'.
+src/app/[locale]/tools/[tool]/page.tsx(199,5): error TS2345: Argument of type 'Locale' is not assignable to parameter of type '"en"'.
+  Type '"ja"' is not assignable to type '"en"'.
+src/lib/seo/metadata.ts(256,5): error TS2353: Object literal may only specify known properties, and 'ja' does not exist in type 'Record<"en", string>'.
+src/lib/seo/structured-data.ts(235,5): error TS2353: Object literal may only specify known properties, and 'ja' does not exist in type 'Record<"en", string>'.
